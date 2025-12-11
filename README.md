@@ -12,8 +12,10 @@ simplePortScanningTool是一款简单且快速的端口扫描工具，支持多�
 ## 安装教程
 提供两种方式：exe和zip
 1. exe方式（仅1.2M）
-（1）需要提前安装好Java运行环境， 推荐下载使用微软OpenJDK发行版：https://learn.microsoft.com/zh-cn/java/openjdk/download
-（2）然后打开exe可执行文件运行即可看到软件主界面。
+
+- 需要提前安装好Java运行环境（推荐下载使用微软OpenJDK发行版：https://learn.microsoft.com/zh-cn/java/openjdk/download）
+
+- 然后打开exe可执行文件运行即可看到软件主界面。
 
 2. zip方式（绿色免安装版）
 解压缩zip，打开里面exe即可运行。
