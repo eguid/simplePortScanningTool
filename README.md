@@ -31,7 +31,7 @@ simplePortScanningTool是一款简单且快速的端口扫描工具，支持多�
 
 
 ## 界面
-![界面演示](demo.png)
+![界面演示](demo2.png)
 
 ## 参与贡献
 
