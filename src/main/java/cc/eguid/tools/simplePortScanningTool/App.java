@@ -2,6 +2,7 @@ package cc.eguid.tools.simplePortScanningTool;
 
 import cc.eguid.tools.simplePortScanningTool.config.AppConfig;
 import cc.eguid.tools.simplePortScanningTool.config.ConfigKeys;
+import cc.eguid.tools.simplePortScanningTool.ui.NetworkMultiPortScanner;
 import cc.eguid.tools.simplePortScanningTool.ui.NetworkPortScanner;
 import cc.eguid.tools.simplePortScanningTool.ui.SimpleNetworkPortScanner;
 import cc.eguid.tools.simplePortScanningTool.util.AppLogger;
@@ -12,8 +13,6 @@ import com.formdev.flatlaf.FlatLightLaf;
 
 import javax.swing.*;
 
-//TIP 要<b>运行</b>代码，请按 <shortcut actionId="Run"/> 或
-// 点击装订区域中的 <icon src="AllIcons.Actions.Execute"/> 图标。
 public class App {
     private static AppConfig config;
 
@@ -72,6 +71,6 @@ public class App {
             ex.printStackTrace();
         }
 
-        SwingUtilities.invokeLater(() -> new NetworkPortScanner());
+        SwingUtilities.invokeLater(() -> new NetworkMultiPortScanner());
     }
 }
